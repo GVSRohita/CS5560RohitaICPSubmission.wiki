@@ -1,0 +1,1 @@
+This is the first in class presentation for the knowledge discovery and management
